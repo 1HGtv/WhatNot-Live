@@ -1,19 +1,8 @@
 {
-  "updated": "2026-11-28T21:33:49.833872+00:00",
+  "updated": "2026-11-28T23:17:55.390694+00:00",
   "username": "1hgtv",
   "avatar": "https://images.whatnot.com/fit-in/200x200/filters:format(webp)/users/15477137/93ba33d0-fa54-44ac-af1b-11825e6f356f.jpeg",
   "shows": [
-    {
-      "id": "7f200485-8ad4-4265-bfbd-d446253b29da",
-      "title": "SINGLES \ud83d\udda4 Small Streamer Saturday",
-      "status": "CREATED",
-      "startTime": 1795902600000.0,
-      "user": "1hgtv",
-      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9jMmVlOWMyMy04YmQ2LTRkZDEtYWNiOC0yMDlkM2M2ZmMyNTIuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=609a419dd11b681667a1314ac4b150de7e88fa274d459abb3251e65b15bdf20d",
-      "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2F7f200485-8ad4-4265-bfbd-d446253b29da",
-      "isRecurring": false,
-      "cadence": ""
-    },
     {
       "id": "2635cd28-0521-4657-af2d-5615c8fd8a89",
       "title": "SINGLES \ud83d\udc4b\ud83c\udf51",
@@ -275,6 +264,17 @@
       "user": "1hgtv",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy81ODU4NDA0MS02YzViLTQ1NzktYTQwYS1kNDgzMWYyNzU0MmQuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=c31d84223f0cd39557ca1969b98ce4b8effd31907d64b29d33369ec6e4d530b8",
       "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2F2850e7cf-740d-46fd-8a1e-3613301ac695",
+      "isRecurring": false,
+      "cadence": ""
+    },
+    {
+      "id": "3fdc456d-aee2-42cc-a1ef-98aee15d5b59",
+      "title": "REGULAR SEASON GAME 7 | Pokemon Singles",
+      "status": "CREATED",
+      "startTime": 1810335540000.0,
+      "user": "1hgtv",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83N2E2NmJkNS1iNTkxLTQxZTMtODI0NS1mOGIxNmNhZjgzYTguanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=23be9aa38188a7cc3e0622413af3a96c6f620d3e7b1c76932cd3929feee15bde",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2F3fdc456d-aee2-42cc-a1ef-98aee15d5b59",
       "isRecurring": false,
       "cadence": ""
     }
