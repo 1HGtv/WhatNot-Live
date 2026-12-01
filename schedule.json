@@ -1,19 +1,8 @@
 {
-  "updated": "2026-12-01T03:34:25.977811+00:00",
+  "updated": "2026-12-01T03:49:28.085007+00:00",
   "username": "1hgtv",
   "avatar": "https://images.whatnot.com/fit-in/200x200/filters:format(webp)/users/15477137/93ba33d0-fa54-44ac-af1b-11825e6f356f.jpeg",
   "shows": [
-    {
-      "id": "3e2dd79f-ad7e-4515-b1a7-bd48d935589d",
-      "title": "SINGLES \ud83d\udc4b\ud83c\udf51",
-      "status": "PLAYING",
-      "startTime": 1796085894006.0,
-      "user": "1hgtv",
-      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9jMmVlOWMyMy04YmQ2LTRkZDEtYWNiOC0yMDlkM2M2ZmMyNTIuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=609a419dd11b681667a1314ac4b150de7e88fa274d459abb3251e65b15bdf20d",
-      "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2F3e2dd79f-ad7e-4515-b1a7-bd48d935589d",
-      "isRecurring": false,
-      "cadence": ""
-    },
     {
       "id": "6a6b5294-b585-427c-add8-32002a13a158",
       "title": "SINGLES \ud83d\udc4b\ud83c\udf51",
@@ -275,6 +264,17 @@
       "user": "1hgtv",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83N2E2NmJkNS1iNTkxLTQxZTMtODI0NS1mOGIxNmNhZjgzYTguanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=23be9aa38188a7cc3e0622413af3a96c6f620d3e7b1c76932cd3929feee15bde",
       "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2F04916455-5141-420e-aea3-6f571114bdc3",
+      "isRecurring": false,
+      "cadence": ""
+    },
+    {
+      "id": "b6675f97-da8b-4f77-b071-ed8b7a0d4030",
+      "title": "REGULAR SEASON GAME 10 | Pokemon Singles",
+      "status": "CREATED",
+      "startTime": 1812149940000.0,
+      "user": "1hgtv",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83N2E2NmJkNS1iNTkxLTQxZTMtODI0NS1mOGIxNmNhZjgzYTguanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=23be9aa38188a7cc3e0622413af3a96c6f620d3e7b1c76932cd3929feee15bde",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2Fb6675f97-da8b-4f77-b071-ed8b7a0d4030",
       "isRecurring": false,
       "cadence": ""
     }
