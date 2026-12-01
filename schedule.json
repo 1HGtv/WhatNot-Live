@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-01T00:48:53.804004+00:00",
+  "updated": "2026-12-01T00:49:00.886768+00:00",
   "username": "1hgtv",
   "avatar": "https://images.whatnot.com/fit-in/200x200/filters:format(webp)/users/15477137/93ba33d0-fa54-44ac-af1b-11825e6f356f.jpeg",
-  "shows": [
-    {
-      "id": "3e2dd79f-ad7e-4515-b1a7-bd48d935589d",
-      "title": "SINGLES \ud83d\udc4b\ud83c\udf51",
-      "status": "PLAYING",
-      "startTime": 1796085894006.0,
-      "user": "1hgtv",
-      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9jMmVlOWMyMy04YmQ2LTRkZDEtYWNiOC0yMDlkM2M2ZmMyNTIuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=609a419dd11b681667a1314ac4b150de7e88fa274d459abb3251e65b15bdf20d",
-      "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2F3e2dd79f-ad7e-4515-b1a7-bd48d935589d",
-      "isRecurring": false,
-      "cadence": ""
-    }
-  ]
+  "shows": []
 }
