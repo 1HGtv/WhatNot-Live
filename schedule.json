@@ -1,22 +1,11 @@
 {
-  "updated": "2026-12-02T09:03:05.452978+00:00",
+  "updated": "2026-12-03T16:09:21.424928+00:00",
   "username": "1hgtv",
   "avatar": "https://images.whatnot.com/fit-in/200x200/filters:format(webp)/users/15477137/93ba33d0-fa54-44ac-af1b-11825e6f356f.jpeg",
   "shows": [
     {
-      "id": "6a6b5294-b585-427c-add8-32002a13a158",
-      "title": "SINGLES \ud83d\udc4b\ud83c\udf51",
-      "status": "CREATED",
-      "startTime": 1796245200000.0,
-      "user": "1hgtv",
-      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy84ZjA5NzU5Zi0yNDBiLTQyNjItYTg1ZS1mYjVjODdkNzE1ZjQuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=6c256940614a43e56218d9d0dc0de7d8a91e91822b89a34b5c42736c0c53c3b6",
-      "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2F6a6b5294-b585-427c-add8-32002a13a158",
-      "isRecurring": false,
-      "cadence": ""
-    },
-    {
       "id": "14534d83-e52a-40bb-af3b-fba3e6d3815e",
-      "title": "SINGLES \ud83d\udc4b\ud83c\udf51",
+      "title": "SINGLES \ud83e\udd2a",
       "status": "CREATED",
       "startTime": 1796331600000.0,
       "user": "1hgtv",
@@ -49,7 +38,7 @@
     },
     {
       "id": "6d83ec4c-91eb-433e-a683-b952f24f8a38",
-      "title": "SINGLES \ud83d\udc4b\ud83c\udf51",
+      "title": "SINGLES Bulk Buns",
       "status": "CREATED",
       "startTime": 1797804000000.0,
       "user": "1hgtv",
@@ -275,6 +264,17 @@
       "user": "1hgtv",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83N2E2NmJkNS1iNTkxLTQxZTMtODI0NS1mOGIxNmNhZjgzYTguanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=23be9aa38188a7cc3e0622413af3a96c6f620d3e7b1c76932cd3929feee15bde",
       "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2F3fdc456d-aee2-42cc-a1ef-98aee15d5b59",
+      "isRecurring": false,
+      "cadence": ""
+    },
+    {
+      "id": "42a05e3d-7e7b-4065-b37b-6810a2dd70e0",
+      "title": "REGULAR SEASON GAME 8 | Pokemon Singles",
+      "status": "CREATED",
+      "startTime": 1810940340000.0,
+      "user": "1hgtv",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83N2E2NmJkNS1iNTkxLTQxZTMtODI0NS1mOGIxNmNhZjgzYTguanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=23be9aa38188a7cc3e0622413af3a96c6f620d3e7b1c76932cd3929feee15bde",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2F42a05e3d-7e7b-4065-b37b-6810a2dd70e0",
       "isRecurring": false,
       "cadence": ""
     }
