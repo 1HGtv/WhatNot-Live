@@ -1,4 +1,12 @@
 {
-  "updated": "2026-12-03T16:34:49.530143+00:00",
-  "lives": []
+  "updated": "2026-12-03T16:35:15.693639+00:00",
+  "lives": [
+    {
+      "user": "veefriends",
+      "title": "\u2b50\ufe0f VF LIVE with ANDY AND MAY \u2b50\ufe0f",
+      "type": "Show",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/4015e278-2821-435b-a20c-76e156674330",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy85YmNhNTk3MS03MjlhLTQwNGYtYjE3OS05MjAxN2U3YmRmZmEuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=d560bba520bf07d8395f10e5b22d12c5aedf233db8c76727335f7526f20f9c92"
+    }
+  ]
 }
