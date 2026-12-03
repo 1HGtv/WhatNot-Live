@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:44:00.878197+00:00",
+  "updated": "2026-12-03T16:44:02.936275+00:00",
   "lives": [
     {
       "user": "woosleys",
@@ -35,6 +35,13 @@
       "type": "Breaks",
       "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/b6a7333b-bb02-47cf-94be-c8ad008262c3",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8wYTAyNjlhYi1iMTY2LTQxZDUtODU3NC1iYWVlYzIxYmY5ZWIuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=cc17b878968a1110fb3914235df8d9a52c9b1a7b91a86d4a3a0b8857efcc9105"
+    },
+    {
+      "user": "krakenhits",
+      "title": "\ud83d\udc19MANOS UPC MANIA\ud83d\udc19",
+      "type": "Show",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/b8ce266d-18ee-4fb4-acdb-b39394899113",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83Y2I2NjhhMS04ODhhLTQxNzctYTI3OS1lZjlkMTg1ZTMyYjAuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=7670aeb4af71a5d09336f88ded986c8d1478573e16868241816ac1513d2aee98"
     }
   ]
 }
