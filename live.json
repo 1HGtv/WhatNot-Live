@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:23:23.375508+00:00",
+  "updated": "2026-12-04T03:23:51.590514+00:00",
   "lives": [
     {
       "user": "ctslabs",
@@ -126,6 +126,13 @@
       "type": "Singles",
       "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/8cc624b7-672d-4a6d-bcab-b888691b8f2e",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83NWIwYWVhNi1jYTRlLTQ2NTQtYTkwMy00NmQyNDEzOGFhYzQuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=da89a0ef974dba31c1876314aad0bea3694ea785a5744f041b5153ad7f704991"
+    },
+    {
+      "user": "loosepacks",
+      "title": "LEGENDARY TREASURES & VENDING SERIES 3 w/ Flockas",
+      "type": "Show",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/bcf765d9-f6e7-410c-b2f9-80cfaa5d81cc",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8yMDNjYWJlOS05ZjRmLTQ5YjAtYjgyYy03YzJlMTk0YmE4NjMuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=e3ff97925d7c11c4cd84c3954bfc86cc4700fe948491beaa34c6dd13fde422ed"
     }
   ]
 }
