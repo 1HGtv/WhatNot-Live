@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:31:33.049973+00:00",
+  "updated": "2026-12-04T17:31:50.015321+00:00",
   "lives": [
     {
       "user": "pokeparadisetcg",
@@ -49,6 +49,13 @@
       "type": "Show",
       "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/09125334-77f2-41ce-adb0-abd8d885722d",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy84ZGZjNmNjNS1iYjU3LTQ1NjQtYWNlNS05ZmJjNzAzNTAxMzYuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=d0cc108ecb67237b7c5c9255cd7b636f3954fdbf58456f85b580f4ad6e4f0537"
+    },
+    {
+      "user": "beezys_basement",
+      "title": "Singles w/Beezy",
+      "type": "Singles",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/4748927b-30d0-4cf6-b05c-3d2bd0f2a8f0",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8zZTNjYzI2NS1mNTdkLTRlNTEtYjQyNi03ODVhZjc3MTc1M2YuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=364ee09245dd00e408aad6f9558d647fdad616342e0afaac66b672770185c528"
     }
   ]
 }
