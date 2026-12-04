@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:25:27.156877+00:00",
+  "updated": "2026-12-04T03:25:33.795451+00:00",
   "lives": [
     {
       "user": "yougotthepull",
@@ -126,6 +126,13 @@
       "type": "Singles",
       "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/6152215c-de03-464d-baaf-052ce44130c4",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9iNDUxYzk2OC0wYzM4LTQ4NWUtOTQ0Ni02ZGU4NWQ1NjMzNzIuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=9e54f4c174b12a99fc012fe5339ff59ebc0cf3f2f2defd8bc4b875c93e941b12"
+    },
+    {
+      "user": "pikachushideout",
+      "title": "Thursday Night Claims!",
+      "type": "Show",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/b15b49e5-4f17-4f53-8780-83e73f8105c5",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8zZDMxNGZkOS1jNGUyLTQwZDctYmY4MC0yZGE3ZjkwZmEyMmQuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=411053802cf0144f06e61abbcece5993f91c3c9dbded443b832990ecc34b1007"
     }
   ]
 }
