@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:50:16.884518+00:00",
+  "updated": "2026-12-04T19:50:30.458143+00:00",
   "lives": [
     {
       "user": "pullwaxbreaks",
@@ -42,6 +42,13 @@
       "type": "Breaks",
       "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/acda3396-00cf-4000-819c-ea5304ae352b",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9mMmVkMzVhMy0xNzFiLTQyOGYtYjc2ZS1mYTYzMTQ5ZWQ0ZGYuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=7d17b22c0b47300dd33e153054a24c0fe87d9a00b4543fe1e46a9d4e688b9d4c"
+    },
+    {
+      "user": "loosepacks",
+      "title": "Friday Afternoon Rips w/ @Poke_AK47",
+      "type": "Show",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/c2fa4c12-afdd-472e-879b-ef41fcb0aa30",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8zNzRlYjhkZi0zMGFlLTRjMGMtYWJlOS04MDNkMGZkODkzMDguanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=9d9411486e3df1aabdf3c7595fbfdeb190d1250e6f8fc77e46c043409c651d35"
     }
   ]
 }
