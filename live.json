@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:58:00.716235+00:00",
+  "updated": "2026-12-07T20:58:06.359542+00:00",
   "lives": [
     {
       "user": "kryptology",
@@ -63,6 +63,13 @@
       "type": "Show",
       "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/a61314c1-7a44-4a9c-817e-6d87b0a83093",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8xMDlmZGQwZC01ZDgxLTRhYzctOWI0Mi0yMTZhYzc5ZjI3YmIuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=90b22cb3ebd1178996435bec20c21d7e4fcda98355a077fd11b6647f31ac54f0"
+    },
+    {
+      "user": "pullwaxbreaks",
+      "title": "2026 TOPPS CHROME F1 SAPPHIRE RANDOM DRIVER BREAKS W NICO",
+      "type": "Breaks",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/f4e96b1a-5c90-4f04-a4c6-718965f080dd",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9mMDNjMWU2Yy04NWY1LTRhMGItYThhOS02MWU5Yzc2ZGU0MzEuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=b54d265d0b335748f4f901cdc631873e0a912cb1868ceef2d7debed8b8327149"
     }
   ]
 }
