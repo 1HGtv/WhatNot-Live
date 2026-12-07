@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:52:39.108243+00:00",
+  "updated": "2026-12-07T20:52:47.279857+00:00",
   "lives": [
     {
       "user": "kryptology",
@@ -21,6 +21,13 @@
       "type": "Show",
       "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/ed750c6d-1f06-4e12-be75-bf1376a263bd",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9iMDJkOTAyNS1hMzIwLTQ2ZTQtYTJkZC05NDU1YjU5YWMxODYuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=74ae86a3029926d6f3122c1d7fa675a3871982a41c8b47ac7edc8ff4b3211523"
+    },
+    {
+      "user": "loosepacks",
+      "title": "Monday Afternoon Rips w/ @ Poke_AK47",
+      "type": "Show",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/be221eda-664e-4bd8-9d78-23c57958bc3b",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9mODFiZWFiMC00ZWU3LTQxNDctOGJiYS04M2U3M2ZlZjhkNDQuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=abd14409e86cfff48b7d54c11f037d3916b735f47dc3321e11220dc58bd2b8ee"
     }
   ]
 }
