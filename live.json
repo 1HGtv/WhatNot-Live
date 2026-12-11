@@ -1,4 +1,12 @@
 {
-  "updated": "2026-12-11T03:20:59.043306+00:00",
-  "lives": []
+  "updated": "2026-12-11T03:24:57.318587+00:00",
+  "lives": [
+    {
+      "user": "videogamerescue",
+      "title": "VIDEO GAME STORE \ud83c\udfae PERSONAL SHOPPER \ud83d\udecd\ufe0f",
+      "type": "Show",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/9f9b5508-9622-4fbf-834e-62edf3f2d445",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy80NjZjMDk3NC05MDdjLTQzODQtOTc1My1mMzBjZjEwMjBiYzIuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=fa948220045b2a380769f070dc020a0a7b57d47ab6d7da5ede73f928bfaa8bdc"
+    }
+  ]
 }
