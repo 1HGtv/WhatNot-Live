@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T04:14:28.643505+00:00",
+  "updated": "2026-12-11T04:15:12.319142+00:00",
   "lives": [
     {
       "user": "ctslabs",
@@ -35,6 +35,13 @@
       "type": "Show",
       "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/03d78894-8148-4985-ab60-2a3b3f65a8b1",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8zNmFlODA2Mi1hNDZhLTQyMzYtYmRiZi1mODkzMWFhOWNiY2YuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=c16a2e8e2f69a4f20ce1fabb7b8528edb2df73f062f87a5f421beea4f44097dd"
+    },
+    {
+      "user": "videogamerescue",
+      "title": "VIDEO GAME STORE \ud83c\udfae PERSONAL SHOPPER \ud83d\udecd\ufe0f",
+      "type": "Show",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A//www.whatnot.com/live/9f9b5508-9622-4fbf-834e-62edf3f2d445",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy80NjZjMDk3NC05MDdjLTQzODQtOTc1My1mMzBjZjEwMjBiYzIuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=fa948220045b2a380769f070dc020a0a7b57d47ab6d7da5ede73f928bfaa8bdc"
     }
   ]
 }
