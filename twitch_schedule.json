@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T04:57:49.417324+00:00",
+  "updated": "2026-12-11T16:46:09.006057+00:00",
   "username": "1HGtv",
   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a2b22cc9-6651-4086-b1c2-622868d3af4d-profile_image-300x300.png",
   "shows": [
@@ -15,14 +15,14 @@
       "url": "https://www.twitch.tv/1HGtv"
     },
     {
-      "id": "eyJzZWdtZW50SUQiOiI0ZDU3NTBkNi1iYTdiLTRmMmQtODU3OS02OWU0MGQxZWM3MTkiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MH0=",
+      "id": "eyJzZWdtZW50SUQiOiI0ZDU3NTBkNi1iYTdiLTRmMmQtODU3OS02OWU0MGQxZWM3MTkiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MX0=",
       "title": "Extract or Die Trying",
       "category": "ARC Raiders",
       "image": "https://static-cdn.jtvnw.net/ttv-boxart/464339927-285x380.jpg",
       "startTime": "2026-12-18T03:00:00+00:00",
-      "endTime": "2028-03-10T07:00:00+00:00",
+      "endTime": "2028-11-10T07:00:00+00:00",
       "isRecurring": true,
-      "cadence": "Weekly until 03/10/28",
+      "cadence": "Weekly until 11/10/28",
       "url": "https://www.twitch.tv/1HGtv"
     },
     {
