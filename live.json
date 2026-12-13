@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:03:02.544834+00:00",
+  "updated": "2026-12-13T17:04:11.851808+00:00",
   "lives": [
     {
       "user": "auctionmom",
@@ -7,6 +7,13 @@
       "type": "Breaks",
       "url": "https://www.whatnot.com/live/b7bf9d49-742b-4230-8371-ed2cee6aaacc",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9mN2RiM2FkNC1kMDE0LTQ3MGQtOGI2Ny02YWU2N2U5NDhkODAuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=a08d2acdb607f39f6ffd4d86246ee46b6eb7bad43b2b28164399d23c387beedf"
+    },
+    {
+      "user": "vortexbreaks",
+      "title": "POWER HOUR WITH MATT",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/21c43ab2-3d93-4156-a459-572388a7a9d7",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy80MzhkMTA2Yi1mODQwLTRlMjUtOWUwNC05MjdhZDJkNjVjYzQuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=7db6c667023cc1f7e832bcb2899de669f2e2e8015f8de2d920667f58ea2f0e08"
     }
   ]
 }
