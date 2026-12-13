@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T19:04:26.994640+00:00",
+  "updated": "2026-12-13T19:09:07.291989+00:00",
   "lives": [
     {
       "user": "auctionmom",
@@ -56,6 +56,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/3bfcd562-5152-4fb5-8dfb-dd14dca80bdb",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83MDZiNTIwMS0wNWFmLTQ3MTUtOWIwMy0yODNkNzYzYjk0YTMuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=e464721f6fd3e0de066f4eecef7de694a2f2c25b710fbe60d136cee7fdb63f69"
+    },
+    {
+      "user": "ponycollects",
+      "title": "Sunday Kickoff with Pony?",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/8912d985-aa68-4dbd-a673-aaad3307f96c",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8xZDcwOTViNy03ZTQwLTQ1YmMtODZjOC0wZmQyZDhlNTkzOWUuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=47901d746e0bf949cd458afe379b7246d88aa601deb17769cdc3e32c62ed9f91"
     }
   ]
 }
