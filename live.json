@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T15:01:13.416677+00:00",
+  "updated": "2026-12-13T15:01:54.493343+00:00",
   "lives": [
     {
       "user": "spacenarwhalz",
@@ -49,6 +49,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/f5679040-5da0-47b0-bd32-0bed7c32d2fe",
       "thumbnail": "https://image.mux.com/5FQuGPvbmtr2KPWVCVDQgOAIEEr9eGGQZ00M4QronWgk/thumbnail.png?width=414&height=640"
+    },
+    {
+      "user": "sanmar48516",
+      "title": "Sunny Sunday Japanese Chase Day with SanMar!",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/9e987ec0-4691-459e-a13c-897570b49706",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9hMzY1YTIyMC0zOTU3LTQyNmQtYjQwNC0zZTQ2MjNiMjlmYzMuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=666bf3f7b8c7c318c02d2f37bf687be3c66b8da377c46eb098789fb0ed9f204c"
     }
   ]
 }
