@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T02:15:40.908081+00:00",
+  "updated": "2026-12-14T02:15:47.443667+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -77,6 +77,13 @@
       "type": "Singles",
       "url": "https://www.whatnot.com/live/33e0bf24-b3ec-44e1-90d8-380e22cbe3c5",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9kNzQ2M2RiZS04OWFmLTRkZTQtOWJiZC1hMTY3MmFlMTAwZDcuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=6fd4beb1f7e3dc3cbeb4e4f0f5033a504cdacbc69df9f68c3485c68074e1d984"
+    },
+    {
+      "user": "loosepacks",
+      "title": "Sunday funday w/ Flockas",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/f0a6a068-7e53-43a2-9491-e20c557a42fe",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy85MDBhMDNlNy1jMjEyLTQ3NjItYWFjMS1hMTFiNWY2OTc2MzguanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=41d4a34f1623de9ae811fca620bb2678bcc10ac8c9f0c07622d90cb0f9e8d48a"
     }
   ]
 }
