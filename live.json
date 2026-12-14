@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T04:17:51.907385+00:00",
+  "updated": "2026-12-14T04:18:09.107214+00:00",
   "lives": [
     {
       "user": "eastsidelover",
@@ -84,6 +84,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/b86139ba-ea3a-435f-af09-be2ea79a0cb9",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9hNmM1YTEwZS00NmIyLTQ2YjEtOWJjMC00MWU3OGVjN2M3ZWEuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=57b9478715d1f7560d02310fbee244fc8a03294415e4312bfa4c1f5bb975d8c6"
+    },
+    {
+      "user": "goodguyscollect",
+      "title": "Pop Up Show!",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/565c246b-ea2a-4432-8d21-8c8860817bc0",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9lOTk2MDdlNS0zZDUzLTQ2YWMtOTdmMi05YTQ0NWJjMTA5NWQuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=1c9deb610dacfacd3878b30ea084791afe7af46201a8a436b2d04b499e05dca1"
     }
   ]
 }
