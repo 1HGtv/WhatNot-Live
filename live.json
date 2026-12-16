@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:38:00.427342+00:00",
+  "updated": "2026-12-16T20:38:09.308549+00:00",
   "lives": [
     {
       "user": "pokeparadisetcg",
@@ -84,6 +84,13 @@
       "type": "Singles",
       "url": "https://www.whatnot.com/live/5bf4085d-2467-4bae-8cd9-38d11bf44640",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83NDAwMzE5Ni1iYzM5LTQwNGMtOGNkNS04MDk5ZmU5YzZjOTkuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=7a2bfcc6e9ab83f4d07c1b9532adff4e70dcc464625962585625eb0ed41f09f6"
+    },
+    {
+      "user": "loosepacks",
+      "title": "Wednesday Afternoon w/ @Poke_AK47",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/774e4538-e15e-4025-924f-6c593cbd7bfa",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy80NGM5NDVmNS1lYmNkLTQ4MzctOTIwNS01OGU1ODUyMTAzNTAuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=75f047ab4782b14410d56703371301460b7980b22aa106320287ec9874f3c687"
     }
   ]
 }
