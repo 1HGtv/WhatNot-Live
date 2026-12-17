@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:02:34.581332+00:00",
+  "updated": "2026-12-17T02:03:23.722625+00:00",
   "lives": [
     {
       "user": "superjuicytcg",
@@ -133,6 +133,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/94bbb447-753d-4e17-a947-f6288c52e419",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9jZDg2YjM3Mi0zOTUzLTQzMmYtODgzZS0zOGY4ZGE1YzNkMWUuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=44b9166d115f08ff6f68a5af5cbf490201a57867168485f0933ab67a66f1c412"
+    },
+    {
+      "user": "videogamerescue",
+      "title": "Video Game Store - Personal Shopping!",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/e1603acc-fc51-4f02-af0d-5e2f1cbcc1e3",
+      "thumbnail": "https://image.mux.com/UbprdK7jxZq7fRtpzFur4Eud4aBDB02VNnvzC02dpWzlI/thumbnail.png?width=414&height=640"
     }
   ]
 }
