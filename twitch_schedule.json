@@ -1,51 +1,6 @@
 {
-  "updated": "2026-12-17T11:59:23.530657+00:00",
+  "updated": "2026-12-17T12:52:13.639750+00:00",
   "username": "1HGtv",
-  "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a2b22cc9-6651-4086-b1c2-622868d3af4d-profile_image-300x300.png",
-  "shows": [
-    {
-      "id": "eyJzZWdtZW50SUQiOiI0ZDU3NTBkNi1iYTdiLTRmMmQtODU3OS02OWU0MGQxZWM3MTkiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MX0=",
-      "title": "Extract or Die Trying",
-      "category": "ARC Raiders",
-      "image": "https://static-cdn.jtvnw.net/ttv-boxart/464339927-285x380.jpg",
-      "startTime": "2026-12-18T03:00:00+00:00",
-      "endTime": "2028-11-10T07:00:00+00:00",
-      "isRecurring": true,
-      "cadence": "Weekly until 11/10/28",
-      "url": "https://www.twitch.tv/1HGtv"
-    },
-    {
-      "id": "eyJzZWdtZW50SUQiOiI0OGU2MWRjZi1mOGI3LTRjNjMtYjUzNy0zMjUxYzNlYTc5NTciLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1Mn0=",
-      "title": "Late Night Legends",
-      "category": "Fortnite",
-      "image": "https://static-cdn.jtvnw.net/ttv-boxart/33214-285x380.jpg",
-      "startTime": "2026-12-23T03:00:00+00:00",
-      "endTime": "2028-11-15T07:00:00+00:00",
-      "isRecurring": true,
-      "cadence": "Weekly until 11/15/28",
-      "url": "https://www.twitch.tv/1HGtv"
-    },
-    {
-      "id": "eyJzZWdtZW50SUQiOiI0OGU2MWRjZi1mOGI3LTRjNjMtYjUzNy0zMjUxYzNlYTc5NTciLCJpc29ZZWFyIjoyMDI3LCJpc29XZWVrIjoxMX0=",
-      "title": "Late Night Legends",
-      "category": "Fortnite",
-      "image": "https://static-cdn.jtvnw.net/ttv-boxart/33214-285x380.jpg",
-      "startTime": "2027-03-17T02:00:00+00:00",
-      "endTime": "2028-11-01T06:00:00+00:00",
-      "isRecurring": true,
-      "cadence": "Weekly until 11/01/28",
-      "url": "https://www.twitch.tv/1HGtv"
-    },
-    {
-      "id": "eyJzZWdtZW50SUQiOiI0ZDU3NTBkNi1iYTdiLTRmMmQtODU3OS02OWU0MGQxZWM3MTkiLCJpc29ZZWFyIjoyMDI3LCJpc29XZWVrIjoxMX0=",
-      "title": "Extract or Die Trying",
-      "category": "ARC Raiders",
-      "image": "https://static-cdn.jtvnw.net/ttv-boxart/464339927-285x380.jpg",
-      "startTime": "2027-03-19T02:00:00+00:00",
-      "endTime": "2028-11-03T06:00:00+00:00",
-      "isRecurring": true,
-      "cadence": "Weekly until 11/03/28",
-      "url": "https://www.twitch.tv/1HGtv"
-    }
-  ]
+  "avatar": "",
+  "shows": []
 }
