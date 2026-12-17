@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:03:54.400974+00:00",
+  "updated": "2026-12-17T00:04:25.681599+00:00",
   "lives": [
     {
       "user": "superjuicytcg",
@@ -105,6 +105,13 @@
       "type": "Surprise Sets",
       "url": "https://www.whatnot.com/live/6f1e9140-872f-4d7b-8fe9-98f5bec76c72",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8zNDc4N2NlNS1iNmQ5LTQ4YmUtOGVkMS1lNzQ5NjllNjNhMjUuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=bcbea970da56c696c246861ccc4f8d9a0ccbd491e9a0a99524f13aa8fd861f99"
+    },
+    {
+      "user": "cardking47_tcg",
+      "title": "WEDNESDAY NIGHT SURPRISES",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/efa31e99-bb7c-4f3a-825e-960704bd0d1c",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8zNmU5MWE3Mi00ZjlkLTRkYzMtYWM4NS0zMDU2MGYwYTIzNDAuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=234320306eb33814c40242da3de79f053d61d0b314d1d01f9730c245de9f6f3f"
     }
   ]
 }
