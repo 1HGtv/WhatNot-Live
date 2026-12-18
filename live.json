@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:43:13.790197+00:00",
+  "updated": "2026-12-18T17:44:45.456472+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -84,6 +84,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/422562eb-8454-4a95-a7b4-73da384a54ce",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8yODdlMjE2NC0xMjVhLTQ0MDItYmQzNy02NTUzN2NmMThiZDQuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=4cab9dc9d8e7a6bbe31245391f9dba36b4272aac1451b174c59ca3aa177a06af"
+    },
+    {
+      "user": "veefriends",
+      "title": "\ud83d\udca5 POP UP & RAID\ud83d\udca5",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/11f4cf6b-ec4f-4aec-91f6-727dbae660e1",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy82MTQ4YTE2Mi03ZDlkLTRiMzktYWVkNi02ZjQwYjYwZmNhZjQuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=8c0099f4c07964ee59c6fbfef86825e823a302fc0278b52d2d85444fb670b924"
     }
   ]
 }
