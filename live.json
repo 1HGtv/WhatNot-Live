@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:32:27.829960+00:00",
+  "updated": "2026-12-18T02:32:31.698912+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -147,6 +147,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/75a21d43-37c5-4568-9af9-10efef07de4c",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9kMjA2MGIwYS0yY2NiLTQ0OTQtYjY2Mi0zODNhNWMxYzAxNzMuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=2cb17c947e7dcceb11daed6b5ea2bb1dfd7ef1dd9f5f3267415cd97a9da92915"
+    },
+    {
+      "user": "boredgamer41",
+      "title": "Bulk Night! Givvys!",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/27601a2a-5086-4ac0-ad54-a7d4881e0a59",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8xMzA0ZTU0OC04NDZiLTQzMzYtODIyMy1kMDlhYWI0NTAyYzQuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=50b64a907cf11c710bdbc978094099096a99996725a75c87a91f80ca52fbfb7b"
     }
   ]
 }
