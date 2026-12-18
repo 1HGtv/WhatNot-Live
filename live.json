@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:38:38.406450+00:00",
+  "updated": "2026-12-18T21:39:54.093163+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -119,6 +119,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/70b1b710-b8b9-4203-9d06-b24875bfb29a",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy82ODBjMjIzMS1jNmU3LTQyOTQtOWFkMS04ZmY2N2ZkYWI2NWQuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=a1cd1a9870da222ba0cd9f6ebd435759ec0947ae817180aa37031735ff590b6a"
+    },
+    {
+      "user": "jersrcardvault",
+      "title": "Test",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/cbc9da1d-dcdb-477d-8804-d7cddbadfb27",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogInVzZXJzLzM4NTc3NDMvY2Y2ZDZhOTYtMWUzYy00NjBhLTk5MGYtYWFiZjQyN2ZkMTMxLmpwZWciLCAiZWRpdHMiOiB7InJlc2l6ZSI6IHsid2lkdGgiOiA0MTQsICJoZWlnaHQiOiA2NDAsICJmaXQiOiAiY292ZXIiLCAiYmFja2dyb3VuZCI6IHsiciI6IDI1NSwgImciOiAyNTUsICJiIjogMjU1LCAiYWxwaGEiOiAxfX19LCAib3V0cHV0Rm9ybWF0IjogIndlYnAifQ==?signature=c30542a1451abb11a039c7116cfd5667e23eaf0367a4a8b9ab16c5e7843c13d7"
     }
   ]
 }
