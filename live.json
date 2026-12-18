@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T03:15:00.911174+00:00",
+  "updated": "2026-12-18T03:24:47.047408+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -140,6 +140,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/10fde5ff-bc66-42df-a6d6-0bb8fe6057d6",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8xZDc1ZmM2ZS0xMTBjLTRjMzYtYTlkYS00NGQxZmI1ODIwOTUuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=14756202a3e69fdbf9d69caf5d8b291e9a38ea90dffd8014cd12b3a068945386"
+    },
+    {
+      "user": "garththejust",
+      "title": "Garth's Singles & Sealed",
+      "type": "Singles",
+      "url": "https://www.whatnot.com/live/5d8d23db-9c12-471a-8834-db9841eb862a",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy84MmMxYWUzNi0wMjMwLTQ3Y2UtOTQ4Zi00YzM5ZjFiNmE2OWEuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=404121521c3b31a405d3f29723c807d46fdd4ac223188b60670dc0bbd86c4346"
     }
   ]
 }
