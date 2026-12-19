@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:29:10.202343+00:00",
+  "updated": "2026-12-19T02:29:17.510320+00:00",
   "lives": [
     {
       "user": "novatcg",
@@ -14,6 +14,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/bfcc83a7-ef4a-47f8-82a7-680e942297aa",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9iODMzODMwNC1lYjM2LTRiMzEtYmYyOS0zNjg2M2NkM2U4NWQuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=ba3dbc7cb2d0e265efbda85e2c021ba67241268282383b7fad815dd5ad8fe2e1"
+    },
+    {
+      "user": "chefkenlee",
+      "title": "Friday Consignments",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/b06c994c-21ad-46e7-bf2a-a3cae69fac80",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9lMjcwMjNmOS02OTcwLTQzOGQtYjAyMS1iOWVlZTI3ZGI4MzkuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=5421b9a1827b439c5214f687771ecc00ece6a520345e47ad617b6778a7b09a13"
     }
   ]
 }
