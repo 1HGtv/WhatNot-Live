@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:29:25.240037+00:00",
+  "updated": "2026-12-19T02:29:35.747023+00:00",
   "lives": [
     {
       "user": "novatcg",
@@ -42,6 +42,13 @@
       "type": "Surprise Sets",
       "url": "https://www.whatnot.com/live/f39515fa-5a37-4953-ae7d-9c29748d3b8d",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy81NTVjZDdkMS04MjRlLTRjODMtYTI5Yi05NDRiYmJlOWM3NTguanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=2f33b5681159fc772f9d8d1ec6e9764f3c55f9adc24905415da10c34f0ed217a"
+    },
+    {
+      "user": "nighthawkrips",
+      "title": "Caitlin Clark, super showdown",
+      "type": "Breaks",
+      "url": "https://www.whatnot.com/live/03ab294a-eafc-4c38-90b0-9027f9809877",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83OTJhODJmNy02M2Q5LTQyZjEtYjM5MS00M2M1ZTI3ZmQ3OGIuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=39d5721244707376e2b05a0b2cf855388a2f180bc3fb7c51274caa2b090f5ed3"
     }
   ]
 }
