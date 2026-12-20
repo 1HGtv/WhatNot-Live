@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:02:39.806683+00:00",
+  "updated": "2026-12-20T18:24:34.412252+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -56,6 +56,13 @@
       "type": "Singles",
       "url": "https://www.whatnot.com/live/a8a75e75-9fa5-4c81-90e6-289d9589a3f2",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8yODgxZjA0Ny00NjdhLTQ2MGMtOGQzMi1mMTlkNjU1OTVhNDEuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=4422b1a5008db1bb1b7bf52fd33c0a3cdfb5f9388b79455b28c5a0532306671e"
+    },
+    {
+      "user": "koalacowboy",
+      "title": "Nicks first show! Mega Case Break!",
+      "type": "Breaks",
+      "url": "https://www.whatnot.com/live/ec06a860-0855-44d6-a2d6-246211e4d031",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9mOTA3NzczNi05YjE2LTRhNzAtODBmNi04ZTQwODFiNjQxZjUuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=2fbf2e971d930f60eb14358fc97ce545542e544414003326960cb425c02d5abd"
     }
   ]
 }
