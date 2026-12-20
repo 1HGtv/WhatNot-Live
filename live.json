@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:21:01.854772+00:00",
+  "updated": "2026-12-20T17:23:18.149594+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -49,6 +49,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/c80ddcc0-febf-4ef7-9fb6-442344563575",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy81ZDE1MGQ1YS1mNDA3LTQ1OTYtYmI0MC04MzA0YzcyY2RkNmUuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=e06dd80adfc4141cbacb30fd2b2a767ca42639212789928e34353c1f62ad5112"
+    },
+    {
+      "user": "sanmar48516",
+      "title": "Sunday Showtime with SanMar!",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/1de24678-27cc-47fa-a9bd-49155c112543",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83ZmRlZmQ3Yy0wNTUzLTQ0MDEtODMwOS0yNzI5M2M2MDQ0OWUuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=6300148ff56be429b1d655e6df7ce11284208bed86a7bd60b3bb2c19452100f6"
     }
   ]
 }
