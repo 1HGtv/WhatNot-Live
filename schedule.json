@@ -1,19 +1,8 @@
 {
-  "updated": "2026-12-20T22:15:52.259257+00:00",
+  "updated": "2026-12-20T22:31:19.880676+00:00",
   "username": "1hgtv",
   "avatar": "https://images.whatnot.com/fit-in/200x200/filters:format(webp)/users/15477137/93ba33d0-fa54-44ac-af1b-11825e6f356f.jpeg",
   "shows": [
-    {
-      "id": "6d83ec4c-91eb-433e-a683-b952f24f8a38",
-      "title": "SINGLES Bulk Buns",
-      "status": "CREATED",
-      "startTime": 1797804000000.0,
-      "user": "1hgtv",
-      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy84ZjA5NzU5Zi0yNDBiLTQyNjItYTg1ZS1mYjVjODdkNzE1ZjQuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=6c256940614a43e56218d9d0dc0de7d8a91e91822b89a34b5c42736c0c53c3b6",
-      "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2F6d83ec4c-91eb-433e-a683-b952f24f8a38",
-      "isRecurring": false,
-      "cadence": ""
-    },
     {
       "id": "2734a69f-f26c-4f6f-9d9c-fb75550bb310",
       "title": "KOTH TBD*",
@@ -275,6 +264,17 @@
       "user": "1hgtv",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83N2E2NmJkNS1iNTkxLTQxZTMtODI0NS1mOGIxNmNhZjgzYTguanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=23be9aa38188a7cc3e0622413af3a96c6f620d3e7b1c76932cd3929feee15bde",
       "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2F133e93fa-2b89-465a-9b3c-3b6d0cc69904",
+      "isRecurring": false,
+      "cadence": ""
+    },
+    {
+      "id": "97a4410e-81d6-47f8-a2eb-d3d8542921f7",
+      "title": "REGULAR SEASON GAME 12 | Pokemon Singles",
+      "status": "CREATED",
+      "startTime": 1813359540000.0,
+      "user": "1hgtv",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83N2E2NmJkNS1iNTkxLTQxZTMtODI0NS1mOGIxNmNhZjgzYTguanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=23be9aa38188a7cc3e0622413af3a96c6f620d3e7b1c76932cd3929feee15bde",
+      "url": "https://whatnot.pxf.io/L054y3?u=https%3A%2F%2Fwww.whatnot.com%2Flive%2F97a4410e-81d6-47f8-a2eb-d3d8542921f7",
       "isRecurring": false,
       "cadence": ""
     }
