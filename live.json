@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:46:53.410876+00:00",
+  "updated": "2026-12-20T04:51:40.170530+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -98,6 +98,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/f167e9c8-7d5a-4b6a-aa2e-09b301aa4c4e",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9iOTllNjRlMC0zYmU0LTQ4ZGItYTUzNS1hOWQyMjgxYjkyMGUuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=e27a3777200ac34f0b484b7adb7f0c6d5117706473cb7ec42891c89419958f18"
+    },
+    {
+      "user": "alpha_j",
+      "title": "2nd Last Show of the Year with Alpha J ",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/7b1b17eb-79d5-41cb-9ecd-81891a4cb76a",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogInVzZXJzLzEzNjI4ODY4L2UyMDdjY2ExLTRkNWMtNDkyOC1iZmY5LWE2YmNiM2RjNDVlYS5qcGVnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=b46dab03aa80c4d0fa3a1b527eae5266df86e699793cb9c039caeadaeb6b0206"
     }
   ]
 }
