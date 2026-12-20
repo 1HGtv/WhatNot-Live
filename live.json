@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:14:49.757227+00:00",
+  "updated": "2026-12-20T05:20:45.803600+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -91,6 +91,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/7b1b17eb-79d5-41cb-9ecd-81891a4cb76a",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogInVzZXJzLzEzNjI4ODY4L2UyMDdjY2ExLTRkNWMtNDkyOC1iZmY5LWE2YmNiM2RjNDVlYS5qcGVnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=b46dab03aa80c4d0fa3a1b527eae5266df86e699793cb9c039caeadaeb6b0206"
+    },
+    {
+      "user": "pokeandcoinco",
+      "title": "$1 PACKS AND SINGLES",
+      "type": "Singles",
+      "url": "https://www.whatnot.com/live/d2218891-b4fa-432b-99b9-d79b735a6d12",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy84MWJmMzliZi0xNjMwLTQyZDMtYTlkOC0xMjlhNTdhZDJjOTEuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=d4c2a7e5b7c93122963861a7db9a213b8d775b9dc5424ffb9e8453b890705728"
     }
   ]
 }
