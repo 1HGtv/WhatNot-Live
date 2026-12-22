@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:54:47.719906+00:00",
+  "updated": "2026-12-22T00:58:55.077264+00:00",
   "lives": [
     {
       "user": "pokeparadisetcg",
@@ -126,6 +126,13 @@
       "type": "Breaks",
       "url": "https://www.whatnot.com/live/ec06a860-0855-44d6-a2d6-246211e4d031",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9mOTA3NzczNi05YjE2LTRhNzAtODBmNi04ZTQwODFiNjQxZjUuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=2fbf2e971d930f60eb14358fc97ce545542e544414003326960cb425c02d5abd"
+    },
+    {
+      "user": "woospins",
+      "title": "RAID",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/ab8fab5c-aafb-48c4-83ab-1d58d32abf68",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogInVzZXJzLzkyNjA5NDgvZDI1YjUxNTgtYTIxMC00MjI5LWFmODgtZDlmMTY3OTYyZjEzLmpwZWciLCAiZWRpdHMiOiB7InJlc2l6ZSI6IHsid2lkdGgiOiA0MTQsICJoZWlnaHQiOiA2NDAsICJmaXQiOiAiY292ZXIiLCAiYmFja2dyb3VuZCI6IHsiciI6IDI1NSwgImciOiAyNTUsICJiIjogMjU1LCAiYWxwaGEiOiAxfX19LCAib3V0cHV0Rm9ybWF0IjogIndlYnAifQ==?signature=26f90fa369265750945b1357ac0d4351b3eee39523c332fd0ab7d1945f8285bc"
     }
   ]
 }
