@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:39:24.394573+00:00",
+  "updated": "2026-12-22T05:14:48.600877+00:00",
   "lives": [
     {
       "user": "spacenarwhalz",
@@ -35,13 +35,6 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/3c6d1081-92ef-4b94-ba7b-d4d2c2aee790",
       "thumbnail": "https://image.mux.com/MOVABRhEQIyGiZNvrX008sQJCzABxpfraGXOp3oWEEs4/thumbnail.png?width=414&height=640"
-    },
-    {
-      "user": "iamhollyhox",
-      "title": "\ud83c\udf82BIRTHDAY SHOW: Eeveelutions Party\ud83c\udf89",
-      "type": "Show",
-      "url": "https://www.whatnot.com/live/5efb88db-d7f9-4a14-b2f2-902fe35a2fe1",
-      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8xMWExOThiOC05NWUxLTQ5OGMtOTlkNC03ODNjYWMxZDAzMjQuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=2cf933cb9f0562254be4e1da9a8854f8c8c0400d11b1ce76ee2f3d6de6df741a"
     },
     {
       "user": "nezuko888",
@@ -105,6 +98,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/d3dcf3e1-d05d-4915-9302-330f6aa4ce9f",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9lYjUyZDU3Mi05OTBhLTRlMGQtODRjOS0yNTYxZmJkNDJmYTcuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=461c709956f893b24cb2725796ade0ea8048de549e94779fe4b6113e6c18ce0b"
+    },
+    {
+      "user": "goodguyscollect",
+      "title": "Mondays with GoodGuys",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/1479c809-b351-4f3a-a240-bbbde3a128cd",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy82YTJkZjRmYi03YWQzLTQ4YmQtOTVkZS05ODUyZmZjYmUxODQuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=ee6a4216605a412130cd7751daac1fb3caf9dd8ace9f5012e0bd9e1cb0a68d19"
     }
   ]
 }
