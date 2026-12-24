@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:14:50.234516+00:00",
+  "updated": "2026-12-24T05:15:16.979501+00:00",
   "lives": [
     {
       "user": "novatcg",
@@ -70,6 +70,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/3a639d00-51a6-4ca9-bf70-aedca6c34015",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy84YzNhM2JiMy1lMzg0LTQ0NzQtYjlmZC1lN2M0ZDFiNWVjZDUuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=1e496c074df05ad1a548774d87945a3b00e4e51c014df5ba0402c02d6ce0d27c"
+    },
+    {
+      "user": "videogamerescue",
+      "title": "Retro Game Night",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/be909ce9-e3c4-49ff-8743-9d4c7ba2cb50",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogInVzZXJzLzk1MzA3NS9mNjgyZjBjYS00MzJlLTRiM2MtYTE1Ny1hZWEyZmUxZTc0MTQuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=f28649d5e05f79d628a94a566c0efedadc81174d23b340c4b3425bc3a5f1cdfe"
     }
   ]
 }
