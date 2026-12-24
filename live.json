@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:25:20.728870+00:00",
+  "updated": "2026-12-24T01:27:27.618475+00:00",
   "lives": [
     {
       "user": "novatcg",
@@ -105,6 +105,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/c2b456eb-ef0a-45d9-b734-d8fb9875d39f",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9kYjc3MDYxMy0xNDY3LTQ5OGUtYjRlMC03YjJkYzBhNmE0M2YuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=5c592bad40e55d003e5006474866c668ff0e63ee8e81b85b3c137558348e745f"
+    },
+    {
+      "user": "beard_dad_cardz",
+      "title": "Free packs and singles!",
+      "type": "Singles",
+      "url": "https://www.whatnot.com/live/3b20fd66-db67-4486-be96-3fac58671aa8",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9lYzIxMWUxNC03ODM2LTRlZDYtODAzMS1jODFlZjAyYzI2YmIuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=9296b44ec42a27d6b72266ef448721c5425d818491e500a9dd3068d4eb51558d"
     }
   ]
 }
