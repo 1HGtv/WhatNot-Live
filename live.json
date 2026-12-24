@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:05:58.398366+00:00",
+  "updated": "2026-12-24T01:06:03.046993+00:00",
   "lives": [
     {
       "user": "beard_dad_cardz",
@@ -84,6 +84,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/05ac2a1a-9ad4-41b4-b4d7-7b1aa231f782",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8yMDM2ODZhZi1jMDliLTQzZGMtOTEyMC0wM2QzOTViNDkzZGUuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=a6f35aedddd8d6c73fe0e93e8a97dc45cabc1c538c48cce8c1d5c78f6b19bfa0"
+    },
+    {
+      "user": "woospins",
+      "title": "RAID",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/b0ce5b70-a393-4f8f-ae84-3dd22bb1f38f",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogInVzZXJzLzkyNjA5NDgvZDI1YjUxNTgtYTIxMC00MjI5LWFmODgtZDlmMTY3OTYyZjEzLmpwZWciLCAiZWRpdHMiOiB7InJlc2l6ZSI6IHsid2lkdGgiOiA0MTQsICJoZWlnaHQiOiA2NDAsICJmaXQiOiAiY292ZXIiLCAiYmFja2dyb3VuZCI6IHsiciI6IDI1NSwgImciOiAyNTUsICJiIjogMjU1LCAiYWxwaGEiOiAxfX19LCAib3V0cHV0Rm9ybWF0IjogIndlYnAifQ==?signature=26f90fa369265750945b1357ac0d4351b3eee39523c332fd0ab7d1945f8285bc"
     }
   ]
 }
