@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:14:47.563526+00:00",
+  "updated": "2026-12-24T06:15:46.054188+00:00",
   "lives": [
     {
       "user": "randylopez728",
@@ -56,6 +56,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/c45a57e6-cf64-479f-91a0-853a96b236e9",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy81MWVlNGU3Zi0xZjMxLTRjZDMtYjljMy00YjdiNDk0M2ZjM2EuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=0a30291472848a742eb4853fa0e76cdecefd12cd966ce4c1e0e067dad9b9066c"
+    },
+    {
+      "user": "cactus_tcg",
+      "title": "HO HO HO\ud83c\udf84",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/6654a188-86c1-44bc-856d-90c3a0d034d8",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy83NDMzMDE4ZS0zZDU3LTRjZWMtOWMzOC1jOTg5N2NhNmM3OWMuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=bb643a2a7beb5395fb748966faf038e9d8d7d123d785013cb09aaaa484358354"
     }
   ]
 }
