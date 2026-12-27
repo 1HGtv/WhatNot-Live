@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:07:27.772295+00:00",
+  "updated": "2026-12-27T23:01:21.531187+00:00",
   "lives": [
     {
       "user": "ctslabs",
@@ -63,6 +63,13 @@
       "type": "Surprise Sets",
       "url": "https://www.whatnot.com/live/1cb20bb7-0218-4e81-94b7-33195735b257",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8zOGU2YjE3YS0yZmZjLTQwZTQtYTkxMS00NTUyMDYyM2M1NjMuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=2760b24c8c27b61e5c65de6984406120d8616a6df8a77194d3db9cfd386fc4f6"
+    },
+    {
+      "user": "dontbeaherobilly",
+      "title": "Sunday Night Flashies!",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/14b5e516-0820-4d5e-9cd3-ff6a69a50249",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9kM2Q1NTdhYS02OTA1LTRjNTYtYWUyYy0yMTE5YjI1ODdiMTguanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=aa24d30672a63e64e695eb490602a5b5b9ed88b970fe44cf92ff5e0d80e357d7"
     }
   ]
 }
