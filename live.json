@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:59:49.680792+00:00",
+  "updated": "2026-12-29T03:02:00.157771+00:00",
   "lives": [
     {
       "user": "evolve_and_chill",
@@ -140,6 +140,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/72b1ccd4-a8d4-41a5-b4d8-b9ec5390cad9",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8xMDk1OTIzYi0xZmZhLTQ5YTgtOGE0NC01OWI4ZTViMzAyNGEuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=0c38e677e926227d291be9d86339fe79ba4bc4f861a1a627efa1999ba7820ce5"
+    },
+    {
+      "user": "marvinh777",
+      "title": "Pack Rips, Slabs, Claims.",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/e1811612-bab2-4c84-9f11-e14f24b2fcd4",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy84YzNhM2JiMy1lMzg0LTQ0NzQtYjlmZC1lN2M0ZDFiNWVjZDUuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=1e496c074df05ad1a548774d87945a3b00e4e51c014df5ba0402c02d6ce0d27c"
     }
   ]
 }
