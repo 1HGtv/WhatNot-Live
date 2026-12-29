@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T04:31:53.832864+00:00",
+  "updated": "2026-12-29T04:32:54.527929+00:00",
   "lives": [
     {
       "user": "loosepacks",
@@ -84,6 +84,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/607349a6-1c37-456a-b207-838f79c2d9f9",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy80ZWE1OTIyMS00MzQyLTQyNzYtOTRlMC05ZjJmNjg5YmUzNjYuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=49d19f41eb713d0bd4ab7bb700b9a6513f227d559dda45f5f2f28173eac6643e"
+    },
+    {
+      "user": "goodguyscollect",
+      "title": "Mondays with GoodGuys",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/f3a1a4cd-5f9d-4354-9bcc-3820af88128c",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy82YTJkZjRmYi03YWQzLTQ4YmQtOTVkZS05ODUyZmZjYmUxODQuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=ee6a4216605a412130cd7751daac1fb3caf9dd8ace9f5012e0bd9e1cb0a68d19"
     }
   ]
 }
