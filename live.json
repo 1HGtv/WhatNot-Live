@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:52:09.596427+00:00",
+  "updated": "2026-12-30T04:52:25.741228+00:00",
   "lives": [
     {
       "user": "spacenarwhalz",
@@ -133,6 +133,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/30bdad6a-1ba8-442c-a1b7-5065f799a6e7",
       "thumbnail": "https://image.mux.com/5rVOqfYyEZlKDnYEFDsOKtCVCL00W2RkHGG004bfmOkaQ/thumbnail.png?width=414&height=640"
+    },
+    {
+      "user": "cactus_tcg",
+      "title": "\ud83d\udcabHOLIDAY NUKES @ $1\ud83d\udcab",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/5527cdd1-d1c9-4589-8efc-4e658bdd812f",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy80ODc2ZGM2Ni0yOTVjLTRhMzMtYjVhMy1hODc1ZDg2N2MyOGEuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=dfc0ed6f3c5480b2ccc767e63def0383b3119e7f21631987a25c1af1bfd0f5a0"
     }
   ]
 }
