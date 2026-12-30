@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:28:38.568782+00:00",
+  "updated": "2026-12-30T22:28:51.770620+00:00",
   "lives": [
     {
       "user": "pokeparadisebreaks",
@@ -63,6 +63,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/c42573ad-fc42-4b24-a6cc-2542501bcea6",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy81MTRiNjNlYi0xYzZjLTRmNGItYTk2Zi1kM2FkMzMxYWI5NDIuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=d0140935399cdf1c823346fb6979715d329dc9acfd726b3d9496ddef5bf37132"
+    },
+    {
+      "user": "marvinh777",
+      "title": "Pop Up",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/723801d3-a0c6-4503-bd02-c081e83bca07",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9kMjIxZmI1Yi1lN2E0LTRiMDktYmEwNi01ZWY5ZTEyM2U3NzIuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=ee605e1d8f4a11e59536cdb584de4a08b6a52d87e27af2568594825c55649680"
     }
   ]
 }
