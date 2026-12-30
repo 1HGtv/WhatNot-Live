@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:26:59.150810+00:00",
+  "updated": "2026-12-30T20:27:15.340452+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -56,6 +56,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/9b2f5ea4-c1a1-4f48-be6a-93ef1e6af457",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8xOTFkNjkwMi00M2I2LTQ3YTAtOTE2NS01NzJlMzkxYTFjOTQuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=dd38655a05837c033a09a9e1e2d7f0ed5a7c07369c7eaebb40a28440d73c135b"
+    },
+    {
+      "user": "spacenarwhalz",
+      "title": "SOLO SODA SLAB SHOW!",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/1cad0b95-9bfc-468f-858d-6b74cfc76578",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy82ZDNmZDVlYy1hMWYyLTRiZTUtOGI5NS0zNzZlZTI0OGExNTUuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=30a88c14f20b29ddf164bc858120bacc8e652502caac4df14058ec4eb32e1711"
     }
   ]
 }
