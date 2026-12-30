@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:11:44.812101+00:00",
+  "updated": "2026-12-30T12:19:09.635421+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -63,6 +63,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/ef85cd6e-77c9-4508-8e14-afcc0a0e042f",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8xNGM3MzgzOS1kYWQ0LTRkNjMtYTFlYS0xNzU0Y2ExNTQwNDYuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=708cff17025ad2daf34bd61ecd0e2886321743c589517c184b8eb5f806726e88"
+    },
+    {
+      "user": "tea_cass82",
+      "title": "Binder opening!",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/058ff282-abae-491b-9a62-d068f4b3e21b",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy84MDVlOTA4Ni1mMGVhLTQyNTktYTAzOS0xYmY2YWQzMTRkZWIuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=f23054bdcb1e5ab8bda47276aba0d12d4fb79e4ac1954f4db10eb4eb4b782941"
     }
   ]
 }
