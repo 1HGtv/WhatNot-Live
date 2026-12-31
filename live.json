@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:41:58.552290+00:00",
+  "updated": "2026-12-31T06:42:06.696628+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -70,6 +70,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/18d8a2c8-b994-4af7-baa8-234b001d8a44",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogInVzZXJzLzIxOTM3Njc4Lzk1MWE0MjJiLTYxMzQtNDk1ZC1hNDdmLTIzNWQ5YzhjYzQzMC5qcGVnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=888d77abd2584e9db2e29d8aa53d2d2675d7ff4541db27e0c9e426922d111793"
+    },
+    {
+      "user": "koalacowboy",
+      "title": "Half Case of Hobby with Nick!",
+      "type": "Breaks",
+      "url": "https://www.whatnot.com/live/4287df7d-6464-4089-bbee-940640e4ca4a",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy84M2NjOGY0Ny1iYjEzLTQzMmMtYWM1ZC03YzkxYTI1MDAzODcuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=b0b17d17eaa7732ecdcdcea14b33e7c4b529800bc4596612fde1534b7d18b9b2"
     }
   ]
 }
