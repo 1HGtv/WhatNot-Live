@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:55:05.858853+00:00",
+  "updated": "2026-12-31T06:55:12.240586+00:00",
   "lives": [
     {
       "user": "krakenhits",
@@ -49,6 +49,13 @@
       "type": "Surprise Sets",
       "url": "https://www.whatnot.com/live/cb956350-7e8f-471b-812a-754f3cb28ba3",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9kOGFkYTE1Mi00MjliLTQ4NGMtYTBhZS05ZGE3YTIzOWNhNTEuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=577f0cab060191e9606be0c3dd90ada9dfcc2df12d67ded40a21bbcd96c9e0a4"
+    },
+    {
+      "user": "tznsamurai",
+      "title": "Quick pop up",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/18d8a2c8-b994-4af7-baa8-234b001d8a44",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogInVzZXJzLzIxOTM3Njc4Lzk1MWE0MjJiLTYxMzQtNDk1ZC1hNDdmLTIzNWQ5YzhjYzQzMC5qcGVnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=888d77abd2584e9db2e29d8aa53d2d2675d7ff4541db27e0c9e426922d111793"
     }
   ]
 }
