@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T04:26:45.050277+00:00",
+  "updated": "2026-12-31T04:26:57.105257+00:00",
   "lives": [
     {
       "user": "loosepacks",
@@ -91,6 +91,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/e2314750-40ee-4b7e-b938-d1586653300a",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8wYzZkNWI2Zi0wMjhiLTQ1M2MtYTI5Ni0xMmEwMGVhZWRjNmUuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=7b335e65c75e34657f3230a71f2ac368b6d6bbc65b40042231e871068eeac14e"
+    },
+    {
+      "user": "tdubbz3",
+      "title": "Singles (autos, #, and more)",
+      "type": "Singles",
+      "url": "https://www.whatnot.com/live/0be13cf4-f25f-434f-9809-c025c3336f52",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy85NGU3NDkxMy0zZGZiLTQ4ZjEtOWEzMy1kYjE5OTU3MDZlMWQuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=5d069213c2238bada153d6045cb5b459f6bacbd3f7293a1d14f4be1abab4214a"
     }
   ]
 }
