@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:28:34.615818+00:00",
+  "updated": "2027-01-01T00:29:19.076242+00:00",
   "lives": [
     {
       "user": "koalacowboy",
@@ -56,6 +56,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/68a12e7d-b997-4b4c-afc7-d42d7295312b",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9kOTAyNmUyNi1kODNmLTQ2MDUtODQ4NS04ZDljNGMyM2QyMjMuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=be4cc77eb289dbe484a503579d0168bb71b5947ba5d50291d1bcb4fec16e13cf"
+    },
+    {
+      "user": "spacenarwhalz",
+      "title": "New Years Eve With SpaceNarwhalz",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/280f5ec2-300a-434f-b061-93df1c8ff863",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9mYjU1MjY3Yi05ODJkLTRiNjEtYmI5Yi1jNjc3NmM1MGI0ZjEuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=d36b1cfb3843fabfa1e9fdf009babb583a4f5c6d3e79e08e65f3b79c2d7da6be"
     }
   ]
 }
