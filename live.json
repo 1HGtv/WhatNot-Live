@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T14:55:27.442056+00:00",
+  "updated": "2027-01-02T14:55:58.196259+00:00",
   "lives": [
     {
       "user": "blankslatetcg",
@@ -28,6 +28,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/b9a724a9-172e-4086-a5d9-9de329286266",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy9kMDc2MmE5ZS0yMjI2LTQ1ZDYtOGI4ZC1mZWI2MzllYjc2YzkuanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=2cbb0ba89a52d833456154328705a10a8d725f3bdbd86c9e1cb7b3c1fac427bf"
+    },
+    {
+      "user": "nautikalt",
+      "title": "Bulk (cards) & ART",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/df5edeaa-299c-4bdb-b25a-4fe3b209f2d0",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogInVzZXJzLzM0OTQwMDgwL2ZiZTA0YzVmLTE2MTUtNDFkMC1hMTEyLTYyMzFlZWUwMDI4Zi5qcGVnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=d8b1d4b69aa24f4c7cf4e0797fcfeb5dc44bab93cd219fc1f6e6b7b0ac562553"
     }
   ]
 }
