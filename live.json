@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:12:44.915030+00:00",
+  "updated": "2027-01-02T05:12:58.521682+00:00",
   "lives": [
     {
       "user": "pokeparadisebreaks",
@@ -42,6 +42,13 @@
       "type": "Show",
       "url": "https://www.whatnot.com/live/7406af41-620b-4ed8-8683-c0a8f85073d2",
       "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy8zNjEyZGI4Mi1kODA0LTQ4NTQtOTRmZS05NWQ5NjAzODZhOTguanBlZyIsICJlZGl0cyI6IHsicmVzaXplIjogeyJ3aWR0aCI6IDQxNCwgImhlaWdodCI6IDY0MCwgImZpdCI6ICJjb3ZlciIsICJiYWNrZ3JvdW5kIjogeyJyIjogMjU1LCAiZyI6IDI1NSwgImIiOiAyNTUsICJhbHBoYSI6IDF9fX0sICJvdXRwdXRGb3JtYXQiOiAid2VicCJ9?signature=2c1acb78c24076c4f23014fa2ffd90bf2f9d5af74f8f5428402ecccd225aca15"
+    },
+    {
+      "user": "itstiffbich",
+      "title": "1st Show of the Year!",
+      "type": "Show",
+      "url": "https://www.whatnot.com/live/3f877cfa-1084-476f-b749-583a99323127",
+      "thumbnail": "https://images.whatnot.com/eyJidWNrZXQiOiAid2hhdG5vdC1pbWFnZXMiLCAia2V5IjogImxpdmVzdHJlYW1fdGh1bWJuYWlscy81ZjE1NWEzNC1kNWQ3LTQ4NDMtOWViZC1lMWQ0ZGEwNjE4MjEuanBnIiwgImVkaXRzIjogeyJyZXNpemUiOiB7IndpZHRoIjogNDE0LCAiaGVpZ2h0IjogNjQwLCAiZml0IjogImNvdmVyIiwgImJhY2tncm91bmQiOiB7InIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMX19fSwgIm91dHB1dEZvcm1hdCI6ICJ3ZWJwIn0=?signature=910afd2f1d3875968989fa1a5bafc8d08c4a39630946a52bf987a8068d9902b4"
     }
   ]
 }
